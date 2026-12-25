@@ -1,21 +1,22 @@
 class Diffie < Formula
   desc "Fast diff review tool"
   homepage "https://github.com/sassman/diffie-rs"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sassman/diffie-rs/releases/download/v0.4.0/diffie-aarch64-apple-darwin.tar.xz"
-      sha256 "be793c14cc733fd0e62635bd28dbd6c5bb02b0a6b758104b528200717ca2dcc6"
+      url "https://github.com/sassman/diffie-rs/releases/download/v0.5.0/diffie-aarch64-apple-darwin.tar.xz"
+      sha256 "b55801a9a70bc1669ca214a6f84ca38131ab5358ce72a7ffe4a6d42b9320e6dc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sassman/diffie-rs/releases/download/v0.4.0/diffie-x86_64-apple-darwin.tar.xz"
-      sha256 "43a5e8c7cbeac784b64add88fd352cb1bda26e2310afd98b7d9228555deaa12a"
+      url "https://github.com/sassman/diffie-rs/releases/download/v0.5.0/diffie-x86_64-apple-darwin.tar.xz"
+      sha256 "8189f0058fe3dd6f3edf873fa3b3bca80ca106ff913cdf13642602d4550fb02e"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/sassman/diffie-rs/releases/download/v0.4.0/diffie-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "3153d85b7effe0a510eb57b03f1647714411a6b697e034e8b507ce67afaa7953"
+    url "https://github.com/sassman/diffie-rs/releases/download/v0.5.0/diffie-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "25a3d844e614bd2637aec2fbf85cebc842ff15de88e85c6d3ab0017142e7134c"
   end
+  license "MIT"
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":     {},
